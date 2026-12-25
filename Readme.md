@@ -2,7 +2,7 @@
 install from Github : pip install git+https://github.com/ttttmmttddiikk/Energy_Landscape_Analysis.git  
 
 # Update to the convergence criterion (December 26, 2026)
-The convergence criterion used in the [original study](https://doi.org/10.1371/journal.pmed.1004884) was updated to use the Frobenius norm for $dJ$ and RMS normalization:
+The convergence criterion used in the [original study](https://doi.org/10.1371/journal.pmed.1004884) was updated to use the Frobenius norm for the interaction parameter gradients and root mean square (RMS) normalization:
 
 $$
 \sqrt{

@@ -109,7 +109,7 @@ def calc_MEM_LikelihoodMaximization(binarizedData_ndarray:np.ndarray, ipsilon:fl
         dJ = dJ - np.diag(np.diag(dJ))
         #-----------
         # check Error
-        error = np.sqrt(linalg.norm(dJ,2)**2 + linalg.norm(dh,2)**2)/(n_feature*(n_feature+1))
+        error = np.sqrt((linalg.norm(dJ,"fro")**2 + linalg.norm(dh,2)**2)/(n_feature*(n_feature+1)))
         if print_progress != False:
             print(error)
         if save_progress_of_estimation != False:
